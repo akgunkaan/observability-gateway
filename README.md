@@ -73,7 +73,7 @@ When these metrics are visualized with a tool like Grafana, anomalies in the sys
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Prerequisites
 - [Rust](https://www.rust-lang.org/tools/install)
@@ -116,7 +116,7 @@ hey -z 10s -q 5 http://127.0.0.1:8080/
 
 ---
 
-## 🔬 How to Observe the System
+## How to Observe the System
 
 ### 1. Inspect the Logs
 In the terminal where the application is running, you will see the structured JSON logs being printed. Each log contains the context of the request and the job.
